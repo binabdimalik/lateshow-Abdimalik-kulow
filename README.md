@@ -15,7 +15,8 @@ Follow these instructions to get the project up and running on your local machin
 
 ### Installation
 
-1.  **Clone the repository** (if applicable) or navigate to the project directory.
+1.  **Clone the repository** 
+          git@github.com:binabdimalik/lateshow-Abdimalik-kulow.git
 
 2.  **Install Dependencies**
     ```bash
